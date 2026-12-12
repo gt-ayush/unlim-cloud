@@ -80,15 +80,7 @@ If you find this project helpful, consider supporting us by making a donation. Y
 > [!NOTE]  
 > UPI is only available for Indian users.
 
-<h2>🗃️ License</h2>
 
-This project is licensed under the MIT License **LICENSE** file for details.
-
-<div align="center">
-  <a href="https://github.com/inulute/unlim-cloud/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/inulute/unlim-cloud?color=blue&style=for-the-badge" alt="License">
-  </a>
-</div>
 
 <h2>📝 Acknowledgements</h2>
 
